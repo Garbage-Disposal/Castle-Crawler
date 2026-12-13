@@ -2,7 +2,6 @@ import GameObject from "../engine/gameobject.js"
 import Renderer from "../engine/renderer.js"
 import Physics from "../engine/physics.js"
 import Input from "../engine/input.js"
-//import ParticleSystem from "../engine/particleSystem.js"
 import Projectile from "./projectile.js"
 import {AudioFiles, Images} from "../engine/resources.js"
 import Animator from "../engine/Animator.js"
@@ -155,18 +154,6 @@ class Player extends GameObject
             }
         }
 
-        // let collectibles = this.game.gameObjects.filter((obj) => obj.tag == "Collectible");
-        // for(const c of collectibles)
-        //     {
-        //     if(physics.isColliding(c.getComponent(Physics)))
-        //         {
-        //             AudioFiles.collect.play();
-        //             this.score += 10;
-        //             this.emitParticles(c);
-        //             this.game.removeGameObject(c);
-        //         }
-        //     }
-
         let checkpoints = this.game.gameObjects.filter((obj)=> obj.tag == "checkpoint");
         for (const ch of checkpoints)
         {
@@ -206,7 +193,6 @@ class Player extends GameObject
                 AudioFiles.win.play();
             }
         }
-
     }
 
     startJump()
