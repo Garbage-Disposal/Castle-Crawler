@@ -5,8 +5,6 @@ import Projectile from "./projectile.js";
 import {Images} from "../engine/resources.js"
 import healthbar from "./healthBar.js";
 
-
-
 class Enemy extends GameObject{
     constructor(x, y, w, h, colour, img, moveLimit)
     {
