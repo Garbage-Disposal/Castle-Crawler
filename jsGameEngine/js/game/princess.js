@@ -1,7 +1,6 @@
 import GameObject from "../engine/gameobject.js";
 import Renderer from "../engine/renderer.js";
 import Physics from "../engine/physics.js";
-
 import Animator from "../engine/Animator.js"
 import Animation from "../engine/Animation.js"
 import {prinIdle} from "./princessAnim.js"
@@ -24,7 +23,6 @@ class Princess extends GameObject
     this.animator.setAnimation("Idle");
     this.renderer = this.animator;
     }
-
 }
 
 export default Princess
