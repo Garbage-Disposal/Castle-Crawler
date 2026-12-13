@@ -4,7 +4,7 @@ A game where you are a knight trying to reach the princess atop a tall tower.
 
 # Walkthrough
 
-Refer to game playthrough attached with file.
+Refer to 'CC Playthrough' uploaded to Moodle.
 
 # References
 
