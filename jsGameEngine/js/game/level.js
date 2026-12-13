@@ -85,7 +85,6 @@ class Level extends Game
             new Platform(900,canHeight+1420, 30, 10, 'yellow', Images.tile)
             ];
             
-
         for (const p of platforms)
             {
                 this.addGameObject(p);
@@ -118,7 +117,6 @@ class Level extends Game
                 new Enemy(1200,canHeight+900, 90, 90, 'red', Images.enemy, 20),
                 new Enemy(200,canHeight+1400, 90, 90, 'red', Images.enemy, 20),
                 new Enemy(100,canHeight+2500, 90, 90, 'red', Images.enemy, 20),
-        
             ];
 
             for(const e of enemies)
@@ -135,7 +133,6 @@ class Level extends Game
             this.player.setHealthBar(playerHealthBar);
             this.addGameObject(this.player);
             this.addGameObject(new Button(this.canvas.width/2-50, 10, 100, 30, 'darkred', "Pause"));
-
     }
 
     update(deltaTime)
@@ -150,7 +147,6 @@ class Level extends Game
         super.update(deltaTime);
 
     }
-
 }
 
 export default Level
