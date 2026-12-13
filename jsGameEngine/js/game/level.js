@@ -20,7 +20,6 @@ class Level extends Game
         super(canvas);
         let bg = new Background(0, 0, this.canvas.width, this.canvas.height, Images.background);
         this.addGameObject(bg);
-        //this.player = new Player(700, 4100, Images.player, canvasHeight);
         this.player = new Player(700, 4100, Images.player, canvasHeight);
         this.camera.target = this.player;
         this.camera.confiner = new Confiner (0,0,this.canvas.width, 9000)
